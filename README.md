@@ -52,8 +52,8 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
-cd LOBB_assessment
+git clone https://github.com/iam-anilsolanki/Shorter_url.git
+cd Shorter_url
 ```
 
 ### 2. Set Up a Virtual Environment
@@ -73,9 +73,9 @@ pip install -r requirements.txt
 
 ### 4. Database Configuration
 
-1. Copy the example environment file:
-   ```bash
-   cp .env.example .env
+1. Refer the example environment file:
+   ```
+   env_example.txt
    ```
 2. Open `.env` and update the `DATABASE_URL` with your PostgreSQL credentials:
    ```env
